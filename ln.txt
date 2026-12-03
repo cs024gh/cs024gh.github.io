@@ -1,9 +1,12 @@
 4K超高清,#genre#
 CCTV4K超高清,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227623/index.m3u8?servicetype=1$4K超高清
 CCTV16奥林匹克4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227709/index.m3u8?servicetype=1$4K超高清
+辽宁卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227741/index.m3u8?servicetype=1$4K超高清
 北京卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227629/index.m3u8?servicetype=1$4K超高清
 北京卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227656/index.m3u8?servicetype=1$4K超高清
 东方卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227539/index.m3u8?servicetype=1$4K超高清
+天津卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227744/index.m3u8?servicetype=1$4K超高清
+重庆卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227671/index.m3u8?servicetype=1$4K超高清
 广东卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227712/index.m3u8?servicetype=1$4K超高清
 湖南卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227630/index.m3u8?servicetype=1$4K超高清
 江苏卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227627/index.m3u8?servicetype=1$4K超高清
@@ -11,6 +14,8 @@ CCTV16奥林匹克4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/322122770
 深圳卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227626/index.m3u8?servicetype=1$4K超高清
 四川卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227624/index.m3u8?servicetype=1$4K超高清
 浙江卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227542/index.m3u8?servicetype=1$4K超高清
+贵州卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227674/index.m3u8?servicetype=1$4K超高清
+江西卫视4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227769/index.m3u8?servicetype=1$4K超高清
 咪视界4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227311/index.m3u8?servicetype=1$4K超高清
 至臻视界4K,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227393/index.m3u8?servicetype=1$4K超高清
 央视,#genre#
